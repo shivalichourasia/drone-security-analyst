@@ -1,0 +1,6 @@
+# optional extras
+anthropic>=0.40   # --llm flag
+opencv-python
+pillow
+transformers
+torch

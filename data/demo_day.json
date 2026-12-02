@@ -1,0 +1,275 @@
+[
+  {
+    "frame_id": 1,
+    "timestamp": "2026-12-02T00:01:00",
+    "description": "Person loitering near main gate",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 18,
+      "battery": 98,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 2,
+    "timestamp": "2026-12-02T00:02:00",
+    "description": "Person loitering near main gate, looking toward the house",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 18,
+      "battery": 97,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 3,
+    "timestamp": "2026-12-02T00:04:00",
+    "description": "Person loitering near main gate",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 18,
+      "battery": 96,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 4,
+    "timestamp": "2026-12-02T00:06:00",
+    "description": "Person walking along north fence",
+    "telemetry": {
+      "location": "north fence",
+      "x": 100,
+      "y": 190,
+      "altitude": 22,
+      "battery": 95,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 5,
+    "timestamp": "2026-12-02T00:09:00",
+    "description": "Main gate clear, no person visible",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 20,
+      "battery": 94,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 6,
+    "timestamp": "2026-12-02T06:45:00",
+    "description": "Empty driveway, garage door closed",
+    "telemetry": {
+      "location": "garage",
+      "x": 150,
+      "y": 40,
+      "altitude": 20,
+      "battery": 100,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 7,
+    "timestamp": "2026-12-02T08:15:00",
+    "description": "Blue Ford F150 enters through main gate",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 25,
+      "battery": 100,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 8,
+    "timestamp": "2026-12-02T08:17:00",
+    "description": "Blue Ford F150 parked at garage",
+    "telemetry": {
+      "location": "garage",
+      "x": 150,
+      "y": 40,
+      "altitude": 25,
+      "battery": 99,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 9,
+    "timestamp": "2026-12-02T09:40:00",
+    "description": "Blue Ford F150 exits through main gate",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 25,
+      "battery": 97,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 10,
+    "timestamp": "2026-12-02T10:05:00",
+    "description": "White van stops at main gate; delivery person carrying parcel to front door",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 25,
+      "battery": 95,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 11,
+    "timestamp": "2026-12-02T11:58:00",
+    "description": "Blue Ford F150 entering through main gate",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 25,
+      "battery": 100,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 12,
+    "timestamp": "2026-12-02T12:00:00",
+    "description": "Blue Ford F150 spotted at garage",
+    "telemetry": {
+      "location": "garage",
+      "x": 150,
+      "y": 40,
+      "altitude": 25,
+      "battery": 99,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 13,
+    "timestamp": "2026-12-02T14:20:00",
+    "description": "Red Toyota Camry enters main gate",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 25,
+      "battery": 96,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 14,
+    "timestamp": "2026-12-02T14:22:00",
+    "description": "Red Toyota Camry parked at parking lot",
+    "telemetry": {
+      "location": "parking lot",
+      "x": 40,
+      "y": 60,
+      "altitude": 25,
+      "battery": 95,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 15,
+    "timestamp": "2026-12-02T15:00:00",
+    "description": "Dog wandering near north fence",
+    "telemetry": {
+      "location": "north fence",
+      "x": 100,
+      "y": 190,
+      "altitude": 72,
+      "battery": 94,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 16,
+    "timestamp": "2026-12-02T16:30:00",
+    "description": "Worker trimming hedges near driveway",
+    "telemetry": {
+      "location": "driveway",
+      "x": 100,
+      "y": 60,
+      "altitude": 25,
+      "battery": 92,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 17,
+    "timestamp": "2026-12-02T18:30:00",
+    "description": "Two people walking along driveway",
+    "telemetry": {
+      "location": "driveway",
+      "x": 100,
+      "y": 60,
+      "altitude": 25,
+      "battery": 90,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 18,
+    "timestamp": "2026-12-02T21:45:00",
+    "description": "Main gate clear, no activity",
+    "telemetry": {
+      "location": "main gate",
+      "x": 100,
+      "y": 5,
+      "altitude": 20,
+      "battery": 18,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 19,
+    "timestamp": "2026-12-02T23:10:00",
+    "description": "Grey Nissan SUV parked near back gate",
+    "telemetry": {
+      "location": "back gate",
+      "x": 100,
+      "y": 195,
+      "altitude": 20,
+      "battery": 97,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 20,
+    "timestamp": "2026-12-02T23:25:00",
+    "description": "Person climbing north fence carrying crowbar",
+    "telemetry": {
+      "location": "north fence",
+      "x": 100,
+      "y": 190,
+      "altitude": 22,
+      "battery": 94,
+      "speed": 4.0
+    }
+  },
+  {
+    "frame_id": 21,
+    "timestamp": "2026-12-02T23:40:00",
+    "description": "Person entering storage shed; smoke rising near storage shed",
+    "telemetry": {
+      "location": "storage shed",
+      "x": 170,
+      "y": 170,
+      "altitude": 20,
+      "battery": 92,
+      "speed": 4.0
+    }
+  }
+]

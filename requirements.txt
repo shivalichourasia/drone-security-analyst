@@ -1,0 +1,4 @@
+# core has zero third-party runtime dependencies (stdlib only, Python 3.10+)
+pytest>=7
+matplotlib>=3.7   # only for scripts/make_diagrams.py
+reportlab>=4      # only for scripts/make_report.py

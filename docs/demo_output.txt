@@ -1,0 +1,175 @@
+
+======== 1. LIVE PROCESSING  (telemetry + frame -> log + alerts) =====
+
+Frame  1 | 00:01 | drone@main gate alt=18m bat=98%
+  VLM : Person loitering near main gate
+  LOG : Person loitering at main gate, 00:01.
+  >>> ALERT [HIGH] Person loitering at main gate, 00:01
+
+Frame  2 | 00:02 | drone@main gate alt=18m bat=97%
+  VLM : Person loitering near main gate, looking toward the house
+  LOG : Person loitering at main gate, 00:02.
+
+Frame  3 | 00:04 | drone@main gate alt=18m bat=96%
+  VLM : Person loitering near main gate
+  LOG : Person loitering at main gate, 00:04.
+
+Frame  4 | 00:06 | drone@north fence alt=22m bat=95%
+  VLM : Person walking along north fence
+  LOG : Person walking at north fence, 00:06.
+  >>> ALERT [MEDIUM] Person detected after hours at north fence, 00:06
+
+Frame  5 | 00:09 | drone@main gate alt=20m bat=94%
+  VLM : Main gate clear, no person visible
+  LOG : No activity at main gate, 00:09.
+
+Frame  6 | 06:45 | drone@garage alt=20m bat=100%
+  VLM : Empty driveway, garage door closed
+  LOG : No activity at garage, 06:45.
+
+Frame  7 | 08:15 | drone@main gate alt=25m bat=100%
+  VLM : Blue Ford F150 enters through main gate
+  LOG : Blue Ford F150 entered at main gate, 08:15.
+
+Frame  8 | 08:17 | drone@garage alt=25m bat=99%
+  VLM : Blue Ford F150 parked at garage
+  LOG : Blue Ford F150 parked at garage, 08:17.
+
+Frame  9 | 09:40 | drone@main gate alt=25m bat=97%
+  VLM : Blue Ford F150 exits through main gate
+  LOG : Blue Ford F150 exited at main gate, 09:40.
+
+Frame 10 | 10:05 | drone@main gate alt=25m bat=95%
+  VLM : White van stops at main gate; delivery person carrying parcel to front door
+  LOG : White Van spotted at main gate, 10:05.
+  LOG : Person delivering at front door, 10:05.
+
+Frame 11 | 11:58 | drone@main gate alt=25m bat=100%
+  VLM : Blue Ford F150 entering through main gate
+  LOG : Blue Ford F150 entered at main gate, 11:58.
+  >>> ALERT [INFO] Blue Ford F150 has entered 2 times today (latest 11:58)
+
+Frame 12 | 12:00 | drone@garage alt=25m bat=99%
+  VLM : Blue Ford F150 spotted at garage
+  LOG : Blue Ford F150 spotted at garage, 12:00.
+
+Frame 13 | 14:20 | drone@main gate alt=25m bat=96%
+  VLM : Red Toyota Camry enters main gate
+  LOG : Red Toyota Camry entered at main gate, 14:20.
+
+Frame 14 | 14:22 | drone@parking lot alt=25m bat=95%
+  VLM : Red Toyota Camry parked at parking lot
+  LOG : Red Toyota Camry parked at parking lot, 14:22.
+
+Frame 15 | 15:00 | drone@north fence alt=72m bat=94%
+  VLM : Dog wandering near north fence
+  LOG : Dog spotted at north fence, 15:00.
+  >>> ALERT [MEDIUM] Drone altitude 72 m exceeds 60 m ceiling at 15:00
+
+Frame 16 | 16:30 | drone@driveway alt=25m bat=92%
+  VLM : Worker trimming hedges near driveway
+  LOG : Person spotted at driveway, 16:30.
+
+Frame 17 | 18:30 | drone@driveway alt=25m bat=90%
+  VLM : Two people walking along driveway
+  LOG : Person walking at driveway, 18:30.
+  LOG : Person walking at driveway, 18:30.
+
+Frame 18 | 21:45 | drone@main gate alt=20m bat=18%
+  VLM : Main gate clear, no activity
+  LOG : No activity at main gate, 21:45.
+  >>> ALERT [MEDIUM] Drone battery low (18%) at 21:45
+
+Frame 19 | 23:10 | drone@back gate alt=20m bat=97%
+  VLM : Grey Nissan SUV parked near back gate
+  LOG : Grey Nissan SUV parked at back gate, 23:10.
+  >>> ALERT [HIGH] Unknown vehicle (Grey Nissan SUV) at back gate, 23:10
+
+Frame 20 | 23:25 | drone@north fence alt=22m bat=94%
+  VLM : Person climbing north fence carrying crowbar
+  LOG : Person climbing at north fence, 23:25.
+  >>> ALERT [CRITICAL] Person climbing north fence, 23:25 - possible intrusion
+  >>> ALERT [HIGH] Person with crowbar at north fence, 23:25
+
+Frame 21 | 23:40 | drone@storage shed alt=20m bat=92%
+  VLM : Person entering storage shed; smoke rising near storage shed
+  LOG : Person entered at storage shed, 23:40.
+  LOG : Smoke spotted at storage shed, 23:40.
+  >>> ALERT [HIGH] Person in restricted zone 'storage shed' at 23:40
+  >>> ALERT [CRITICAL] Smoke detected at storage shed, 23:40
+
+======== 2. INDEXED FRAME QUERIES ====================================
+
+Q: show all truck events
+5 event(s) matching 'truck':
+- Blue Ford F150 entered at main gate, 08:15 (frame 7)
+- Blue Ford F150 parked at garage, 08:17 (frame 8)
+- Blue Ford F150 exited at main gate, 09:40 (frame 9)
+- Blue Ford F150 entered at main gate, 11:58 (frame 11)
+- Blue Ford F150 spotted at garage, 12:00 (frame 12)
+
+Q: What happened between 00:00 and 01:00?
+4 event(s) matching between 00:00 and 01:00:
+- Person loitering at main gate, 00:01 (frame 1)
+- Person loitering at main gate, 00:02 (frame 2)
+- Person loitering at main gate, 00:04 (frame 3)
+- Person walking at north fence, 00:06 (frame 4)
+
+Q: anything at the storage shed
+2 event(s) matching at storage shed:
+- Person entered at storage shed, 23:40 (frame 21)
+- Smoke spotted at storage shed, 23:40 (frame 21)
+
+======== 3. CONTEXT-AWARE FOLLOW-UP Q&A ==============================
+
+Q: How many times did the blue ford f150 enter today?
+Blue Ford F150: 2 visit(s), 5 sighting(s), first 08:15, last 12:00
+
+Q: What objects were in the video?
+- Dog (animal): 1 sighting(s), 15:00-15:00
+- Smoke (hazard): 1 sighting(s), 23:40-23:40
+- Person (person): 10 sighting(s), 00:01-23:40
+- Blue Ford F150 (vehicle): 5 sighting(s), 08:15-12:00
+- Red Toyota Camry (vehicle): 2 sighting(s), 14:20-14:22
+- White Van (vehicle): 1 sighting(s), 10:05-10:05
+- Grey Nissan SUV (vehicle): 1 sighting(s), 23:10-23:10
+
+Q: Any suspicious activity?
+- 00:01 [HIGH] Person loitering at main gate, 00:01
+- 00:06 [MEDIUM] Person detected after hours at north fence, 00:06
+- 11:58 [INFO] Blue Ford F150 has entered 2 times today (latest 11:58)
+- 15:00 [MEDIUM] Drone altitude 72 m exceeds 60 m ceiling at 15:00
+- 21:45 [MEDIUM] Drone battery low (18%) at 21:45
+- 23:10 [HIGH] Unknown vehicle (Grey Nissan SUV) at back gate, 23:10
+- 23:25 [CRITICAL] Person climbing north fence, 23:25 - possible intrusion
+- 23:25 [HIGH] Person with crowbar at north fence, 23:25
+- 23:40 [HIGH] Person in restricted zone 'storage shed' at 23:40
+- 23:40 [CRITICAL] Smoke detected at storage shed, 23:40
+
+Q: What should I do?
+- [CRITICAL] Person climbing north fence, 23:25 - possible intrusion
+    -> Treat as intrusion: dispatch security / call police and keep recording.
+- [CRITICAL] Smoke detected at storage shed, 23:40
+    -> Alert emergency services and the owner; keep distance and monitor spread.
+- [HIGH] Person loitering at main gate, 00:01
+    -> Hold drone on target and stream live video; notify on-site security / owner to verify.
+- [HIGH] Unknown vehicle (Grey Nissan SUV) at back gate, 23:10
+    -> Capture plate/close-up pass; compare with known-vehicle list; notify owner.
+- [HIGH] Person with crowbar at north fence, 23:25
+    -> Escalate immediately; do not approach; contact security and emergency services.
+- [HIGH] Person in restricted zone 'storage shed' at 23:40
+    -> Dispatch a guard to the restricted area and keep eyes on target.
+- [MEDIUM] Person detected after hours at north fence, 00:06
+    -> Keep the drone tracking; verify identity against the expected-visitor list.
+- [MEDIUM] Drone altitude 72 m exceeds 60 m ceiling at 15:00
+    -> Descend to the configured patrol ceiling.
+- [MEDIUM] Drone battery low (18%) at 21:45
+    -> Finish current task and return to dock to charge.
+
+======== 4. VIDEO SUMMARY ============================================
+On 2026-12-02 the drone analysed 21 frames: 10 person sightings and 4 distinct vehicle(s); 10 alert(s) raised (2 critical, 4 high); most serious: Person climbing north fence, 23:25 - possible intrusion.
+
+======== 5. SEMANTIC FRAME SEARCH ====================================
+Closest frames:
+- 23:25 @ north fence: Person climbing north fence carrying crowbar (score 0.11)
+- 10:05 @ main gate: White van stops at main gate; delivery person carrying parcel to front door (score 0.09)
