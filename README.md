@@ -4,6 +4,9 @@ A prototype agent for a **docked drone that patrols a fixed property daily**. It
 descriptions, logs objects/events with context, raises real-time security alerts, **indexes every frame** so it can be
 queried by time / object / zone / free text, and answers follow-up questions and summarises the day.
 
+## Demo video
+https://drive.google.com/file/d/1wBO9oyD0YmCjjBSJ5DCSCZe2Ktkw1oe0/view?usp=sharing
+
 ```
 Logs     : Blue Ford F150 spotted at garage, 12:00.
 Alert    : [HIGH] Person loitering at main gate, 00:01

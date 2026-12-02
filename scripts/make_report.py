@@ -15,7 +15,8 @@ from drone_agent import SecurityAnalystAgent
 from drone_agent.simulator import build_demo_scenario
 
 AUTHOR = "Shivali"
-VIDEO_LINK = "Not yet available - demo videos still need to be recorded and uploaded"
+VIDEO_LINK = "https://drive.google.com/file/d/1wBO9oyD0YmCjjBSJ5DCSCZe2Ktkw1oe0/view?usp=sharing"
+VIDEO_LINK_FOR_PDF = VIDEO_LINK.replace("&", "&amp;")
 GITHUB_LINK = "Not yet published - initialize/push the repository and add assignments@flytbase.com as a collaborator"
 
 agent = SecurityAnalystAgent()
@@ -64,7 +65,7 @@ S += [Spacer(1, 3 * cm), P("Drone Security Analyst Agent", ParagraphStyle("T", p
       P("Prototype report - FlytBase AI Engineer assignment", ParagraphStyle("st", parent=B, fontSize=13, alignment=1)),
       Spacer(1, 0.6 * cm), P(f"{AUTHOR} - December 2026", ParagraphStyle("a", parent=B, alignment=1)),
       Spacer(1, 1.2 * cm), img("docs/architecture.png", 16.5), Spacer(1, 0.6 * cm),
-      P(f"<b>Demo videos:</b> {VIDEO_LINK}<br/><b>Repository:</b> {GITHUB_LINK}",
+      P(f"<b>Demo videos:</b> {VIDEO_LINK_FOR_PDF}<br/><b>Repository:</b> {GITHUB_LINK}",
         ParagraphStyle("v", parent=B, alignment=1)), PageBreak()]
 
 # ------------------------------------------------------------------ 1
@@ -164,7 +165,7 @@ for r in agent.results:
         res_lines += [f"      LOG : {l}" for l in r.log]
         res_lines += [f"      >>> ALERT [{a.severity.name}] {a.message}\n          action: {a.recommendation}" for a in r.alerts]
 S += [PageBreak(), P("7. Results (real output of the system)", H1),
-      P(f"Videos showing these runs: {VIDEO_LINK} (Video 1: processing, logs, alerts; Video 2: index queries, follow-ups, summary; Video 3: tests, scalability, AI tooling)."),
+      P(f"Videos showing these runs: {VIDEO_LINK_FOR_PDF} (Video 1: processing, logs, alerts; Video 2: index queries, follow-ups, summary; Video 3: tests, scalability, AI tooling)."),
       P("7.1 Frame processing (selected frames of the simulated day)", H2), Preformatted("\n".join(res_lines), CODE)]
 qs = ["show all truck events", "How many times did the blue ford f150 enter today?", "What happened between 00:00 and 01:00?",
       "someone trying to break in with a tool", "What should I do?"]
